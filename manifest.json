@@ -1,0 +1,10 @@
+{
+  "name": "Sarsıntı-Net & AI Tahliye",
+  "short_name": "Sarsıntı-Net",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f4f7fb",
+  "theme_color": "#1d3557",
+  "lang": "tr",
+  "icons": []
+}
