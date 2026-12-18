@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Acil Durum — Sarsıntı-Net</title>
+</head>
+<body>
+  <h1>Acil Durum Merkezi</h1>
+  <p><em>Bu butonlar yalnızca gerçek acil durumlar içindir.</em></p>
+  <a href="tel:112"><button style="background:#d90429; color:#fff; padding:12px;">112 Acil Çağrı</button></a>
+  <button id="btnTrapped">Enkaz Altındayım (Konumlu Mesaj)</button>
+  <button id="btnFelt">Deprem Yaşadım (Bildir)</button>
+  <select id="unitSelect">
+    <option value="AFAD">AFAD</option>
+    <option value="ITFAIYE">İtfaiye</option>
+    <option value="POLIS">Polis</option>
+    <option value="JANDARMA">Jandarma</option>
+    <option value="ALO153">Belediye (ALO 153)</option>
+  </select>
+  <button id="btnUnitMsg">Yetkili Birime Mesaj Hazırla</button>
+  <pre id="outMsg"></pre>
+  <script type="module" src="./js/acil.js"></script>
+</body>
+</html>
