@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sarsıntı-Net & AI Tahliye</title>
+  <link rel="manifest" href="./manifest.json" />
+  <meta name="theme-color" content="#1d3557" />
+  <link rel="stylesheet" href="./css/style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <h1>Sarsıntı-Net & AI Tahliye</h1>
+    <div class="user-summary">
+      <span id="userEmail">Misafir</span>
+      <button id="btnLogout" class="btn btn-outline" style="display:none;">Çıkış</button>
+      <a id="linkLogin" href="./auth.html" class="btn btn-outline">Giriş / Kayıt</a>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="status-bar">
+      <div class="status-card">
+        <div class="label">Kayıtlı / Anlık Konum</div>
+        <div class="value" id="locStatus">Konum bekleniyor...</div>
+      </div>
+      <div class="status-card">
+        <div class="label">En Yakın Deprem Özeti</div>
+        <div class="value" id="nearestQuake">Yükleniyor...</div>
+      </div>
+      <div class="status-card">
+        <div class="label">Donanım (NodeMCU / Flask)</div>
+        <div class="value" id="hardwareStatus">Kontrol ediliyor...</div>
+      </div>
+    </section>
+
+    <h2 class="section-title">Uygulama Modülleri</h2>
+    <section class="grid-modules">
+      <a class="module-btn" href="./analiz.html">
+        <strong>1. Sarsıntı Analizi</strong>
+        <span>Yapay zekâ ile oda/eşya risk analizi ve kaçış planı</span>
+      </a>
+      <a class="module-btn" href="./depremler.html">
+        <strong>2. Son Depremler</strong>
+        <span>Evim ve yakın bölgelerdeki son depremler listesi</span>
+      </a>
+      <a class="module-btn" href="./cocuk.html">
+        <strong>3. Çocuk Simülasyonu</strong>
+        <span>Çök-Kapan-Tutun oyunlaştırılmış deprem eğitimi</span>
+      </a>
+      <a class="module-btn" href="./harita.html">
+        <strong>4. Acil Toplanma Haritası</strong>
+        <span>En yakın toplanma alanları ve çevrimdışı harita</span>
+      </a>
+    </section>
+
+    <section class="emergency-section">
+      <h2>Acil Durum Butonları (112 ve Yetkili Birimler)</h2>
+      <div class="emergency-grid">
+        <a href="tel:112" class="btn btn-danger">112 Acil Çağrı</a>
+        <a href="./acil.html" class="btn btn-danger">Enkaz Altındayım</a>
+        <a href="./acil.html" class="btn btn-danger">Deprem Yaşadım</a>
+        <a href="./acil.html" class="btn btn-secondary">Yetkili Birimlere Mesaj</a>
+      </div>
+    </section>
+
+    <section class="test-section">
+      <div>
+        <strong>Sistem Testi</strong>
+        <p style="font-size:0.85rem; color:#6c757d;">Oturum, veritabanı, API, sensör ve köprü bağlantılarını sına.</p>
+      </div>
+      <a href="./test.html" class="btn btn-secondary">Tümünü Test Et</a>
+    </section>
+  </main>
+
+  <script type="module" src="./js/dashboard.js"></script>
+</body>
+</html>
