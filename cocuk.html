@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Çocuk Deprem Simülasyonu — Sarsıntı-Net</title>
+</head>
+<body>
+  <h1>3. Çocuklar İçin Deprem Simülasyonu</h1>
+  <p>Deprem başladığında doğru adımları <strong>sırasıyla</strong> seç:</p>
+  <div id="buttons">
+    <button data-step="TUTUN" style="font-size:20px; padding:14px;">Tutun</button>
+    <button data-step="COK" style="font-size:20px; padding:14px;">Çök</button>
+    <button data-step="KAPAN" style="font-size:20px; padding:14px;">Kapan</button>
+  </div>
+  <p id="feedback" style="font-size:18px; font-weight:bold;"></p>
+  <p>Puan: <span id="score">0</span> ⭐</p>
+  <button id="btnResetGame">Yeniden Başla</button>
+  <script type="module" src="./js/cocuk.js"></script>
+</body>
+</html>
